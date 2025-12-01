@@ -1,0 +1,270 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fur, Feathers, and Fins - Product Detail</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Poppins', 'sans-serif'],
+                    },
+                    colors: {
+                        primary: {
+                            DEFAULT: '#252F48',
+                            'dark': '#1B2232' 
+                        },
+                        secondary: {
+                            DEFAULT: '#20BCB6',
+                        },
+                        accent: {
+                            DEFAULT: '#D16D79',
+                        },
+                        'gray-light': '#EDEDEE',
+                        'gray-medium': '#D1D5DB',
+                        'gray-dark': '#6c757d',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+<body class="font-sans antialiased text-primary bg-white">
+
+    <header class="bg-white border-b border-gray-medium sticky top-0 z-50 shadow-sm">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <a href="index.html" class="flex-shrink-0 flex items-center">
+                    <img src="https://res.cloudinary.com/dtwmyyf3b/image/upload/v1762439716/Fur_Feathers_and_Fins_Pet_Boutique_-_logo_and_color_codes_page-0001_mayg0o.jpg" alt="Fur, Feathers, and Fins Pet Boutique Logo" class="h-12 w-auto">
+                </a>
+
+                <nav class="hidden lg:flex lg:space-x-4">
+                    <a href="index.html" class="nav-link border-b-2 border-transparent hover:border-secondary hover:text-secondary inline-flex items-center px-1 pt-1 text-base font-semibold">Home</a>
+                    <a href="products.html" class="nav-link border-b-2 border-transparent hover:border-secondary hover:text-secondary inline-flex items-center px-1 pt-1 text-base font-semibold">Products</a>
+                    <a href="about.html" class="nav-link border-b-2 border-transparent hover:border-secondary hover:text-secondary inline-flex items-center px-1 pt-1 text-base font-semibold">About Us</a>
+                    <a href="contact.html" class="nav-link border-b-2 border-transparent hover:border-secondary hover:text-secondary inline-flex items-center px-1 pt-1 text-base font-semibold">Contact Us</a>
+                </nav>
+
+                <div class="flex items-center">
+                    <button class="p-2 text-gray-dark hover:text-primary rounded-full hover:bg-gray-light">
+                        <span class="sr-only">Search</span>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+                    </button>
+                    <a href="cart.html" class="cart-icon-wrapper ml-2 p-2 text-gray-dark hover:text-primary rounded-full hover:bg-gray-light">
+                        <span class="sr-only">Cart</span>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path><line x1="3" y1="6" x2="21" y2="6"></line><path d="M16 10a4 4 0 0 1-8 0"></path></svg>
+                        <span id="cart-indicator-dot" class=""></span>
+                    </a>
+                    <button id="mobile-menu-btn" class="lg:hidden ml-2 p-2 text-gray-dark hover:text-primary">
+                        <span class="sr-only">Open menu</span>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div id="mobile-menu" class="lg:hidden hidden border-t border-gray-medium">
+            <div class="space-y-1 pt-2 pb-3 px-2">
+                <a href="index.html" class="nav-link mobile block px-3 py-2 rounded-md text-base font-semibold text-primary hover:bg-gray-light">Home</a>
+                <a href="products.html" class="nav-link mobile block px-3 py-2 rounded-md text-base font-semibold text-primary hover:bg-gray-light">Products</a>
+                <a href="about.html" class="nav-link mobile block px-3 py-2 rounded-md text-base font-semibold text-primary hover:bg-gray-light">About Us</a>
+                <a href="contact.html" class="nav-link mobile block px-3 py-2 rounded-md text-base font-semibold text-primary hover:bg-gray-light">Contact Us</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8 py-12">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+                
+                <div>
+                    <img id="main-product-image" src="https://placehold.co/600x600/F0F0F0/AAA?text=Dog+Food" alt="Premium Dog Food" class="w-full rounded-lg shadow-md border border-gray-medium">
+                    <div class="grid grid-cols-5 gap-4 mt-4">
+                        <img src="https://placehold.co/150x150/F0F0F0/AAA?text=Dog+Food" alt="Thumbnail 1" class="gallery-thumbnail rounded active">
+                        <img src="https://placehold.co/150x150/F0F0F0/AAA?text=Kibble" alt="Thumbnail 2" class="gallery-thumbnail rounded">
+                        <img src="https://placehold.co/150x150/F0F0F0/AAA?text=Dog+Eating" alt="Thumbnail 3" class="gallery-thumbnail rounded">
+                        <img src="https://placehold.co/150x150/F0F0F0/AAA?text=Bag" alt="Thumbnail 4" class="gallery-thumbnail rounded">
+                        <img src="https://placehold.co/150x150/F0F0F0/AAA?text=Info" alt="Thumbnail 5" class="gallery-thumbnail rounded">
+                    </div>
+                </div>
+
+                <div>
+                    <h1 id="product-name" class="text-4xl font-bold">Premium Grain-Free Dog Food</h1>
+                    <p class="text-gray-dark text-lg mt-2">Dogs</p>
+                    <p class="text-4xl font-bold text-secondary my-6">$64.99</p>
+
+                    <p class="text-gray-dark text-lg leading-relaxed mb-8">
+                        A balanced, protein-rich formula for dogs of all life stages. Made with real salmon, sweet potatoes, and essential vitamins to support a healthy coat, strong muscles, and optimal digestion.
+                    </p>
+
+                    <div class="flex flex-col sm:flex-row items-start sm:items-center gap-6">
+                        <div class="quantity-input-wrapper">
+                            <button class="quantity-btn quantity-minus" type="button">&minus;</button>
+                            <input id="product-quantity" type="number" class="quantity-input" value="1" min="1">
+                            <button class="quantity-btn quantity-plus" type="button">&plus;</button>
+                        </div>
+                        <button id="add-to-cart-pdp" class="w-full sm:w-auto bg-primary text-white py-3 px-12 rounded-lg font-bold text-lg hover:bg-primary-dark transition duration-300">
+                            Add to Cart
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mt-20">
+                <div class="border-b border-gray-medium">
+                    <button class="tab-button active" data-tab="tab-description">Description</button>
+                    <button class="tab-button" data-tab="tab-specs">Ingredients</button>
+                    <button class="tab-button" data-tab="tab-reviews">Reviews (3)</button>
+                </div>
+                <div class="py-8 text-gray-dark text-lg leading-relaxed">
+                    
+                    <div id="tab-description" class="tab-panel active prose max-w-none">
+                        <p>Give your dog the nutrition they deserve. Our grain-free formula is designed for sensitive stomachs and provides a high-protein, low-carb diet that mirrors a natural canine diet. It's packed with Omega-3 and Omega-6 fatty acids for skin and coat health.</p>
+                        <ul class="list-disc pl-6 space-y-2 mt-4">
+                            <li><strong>Real Salmon First:</strong> High-quality protein for lean muscle.</li>
+                            <li><strong>Grain-Free & Gluten-Free:</strong> Easy to digest, ideal for sensitive dogs.</li>
+                            <li><strong>Rich in Omegas:</strong> For a healthy, shiny coat.</li>
+                            <li><strong>No Artificial Colors or Flavors:</strong> Just natural, wholesome ingredients.</li>
+                        </ul>
+                    </div>
+
+                    <div id="tab-specs" class="tab-panel prose max-w-none">
+                        <h4 class="font-bold">Ingredients:</h4>
+                        <p>Salmon, Sweet Potatoes, Peas, Lentils, Canola Oil, Flaxseed, Natural Flavor, Blueberries, Cranberries, Vitamins & Minerals...</p>
+                        
+                        <h4 class="font-bold mt-4">Guaranteed Analysis:</h4>
+                        <table class="w-full text-left">
+                            <tbody class="divide-y divide-gray-medium">
+                                <tr class="bg-gray-light">
+                                    <td class="py-3 px-4 font-medium">Crude Protein</td>
+                                    <td class="py-3 px-4">25.0% min</td>
+                                </tr>
+                                <tr>
+                                    <td class="py-3 px-4 font-medium">Crude Fat</td>
+                                    <td class="py-3 px-4">15.0% min</td>
+                                </tr>
+                                <tr class="bg-gray-light">
+                                    <td class="py-3 px-4 font-medium">Crude Fiber</td>
+                                    <td class="py-3 px-4">5.0% max</td>
+                                </tr>
+                                <tr>
+                                    <td class="py-3 px-4 font-medium">Moisture</td>
+                                    <td class="py-3 px-4">10.0% max</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <div id="tab-reviews" class="tab-panel space-y-8">
+                        <div class="border-b border-gray-medium pb-6">
+                            <div class="flex items-center mb-2">
+                                <span class="text-secondary font-bold text-2xl">★★★★★</span>
+                                <h4 class="text-xl font-bold ml-4 text-primary">My dog loves this!</h4>
+                            </div>
+                            <p class="mb-3">My picky golden retriever finishes his bowl every time. His coat has never been shinier. A+!</p>
+                            <p class="text-sm text-gray-dark"><strong>Mark T.</strong> on July 15, 2024</p>
+                        </div>
+                        <div class="border-b border-gray-medium pb-6">
+                            <div class="flex items-center mb-2">
+                                <span class="text-secondary font-bold text-2xl">★★★★☆</span>
+                                <h4 class="text-xl font-bold ml-4 text-primary">Good for sensitive stomachs</h4>
+                            </div>
+                            <p class="mb-3">My lab has a sensitive stomach and this is one of the few foods that doesn't upset it. A little pricey, but worth it.</p>
+                            <p class="text-sm text-gray-dark"><strong>Sarah J.</strong> on July 11, 2024</p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <section class="mt-20 pt-16 border-t border-gray-medium">
+                <h2 class="text-3xl font-bold text-center mb-10">You Might Also Like</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                    <div class="product-card">
+                        <a href="product-detail.html" class="block bg-white rounded-lg shadow-md overflow-hidden border border-gray-medium group transition-shadow hover:shadow-xl">
+                            <img src="https://placehold.co/600x600/F0F0F0/AAA?text=Dog+Treats" alt="Product 1" class="w-full h-64 object-cover">
+                            <div class="p-6">
+                                <h3 class="product-title font-bold text-lg truncate">Healthy Dog Treats</h3>
+                                <p class="product-price text-xl font-bold text-secondary mt-2 mb-4">$12.99</p>
+                                <button class="add-to-cart-btn w-full bg-primary text-white py-2 px-4 rounded-lg font-medium hover:bg-primary-dark transition duration-300">Add to Cart</button>
+                            </div>
+                        </a>
+                    </div>
+                    <div class="product-card">
+                        <a href="product-detail.html" class="block bg-white rounded-lg shadow-md overflow-hidden border border-gray-medium group transition-shadow hover:shadow-xl">
+                            <img src="https://placehold.co/600x600/F0F0F0/AAA?text=Chew+Toy" alt="Product 2" class="w-full h-64 object-cover">
+                            <div class="p-6">
+                                <h3 class="product-title font-bold text-lg truncate">Durable Chew Toy</h3>
+                                <p class="product-price text-xl font-bold text-secondary mt-2 mb-4">$16.99</p>
+                                <button class="add-to-cart-btn w-full bg-primary text-white py-2 px-4 rounded-lg font-medium hover:bg-primary-dark transition duration-300">Add to Cart</button>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+    </main>
+
+    <footer class="bg-primary text-gray-medium mt-20">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8 py-16">
+            <div class="grid grid-cols-1 md:grid-cols-4 lg:grid-cols-5 gap-8">
+                <div class="lg:col-span-2">
+                    <img src="https://res.cloudinary.com/dtwmyyf3b/image/upload/v1762439716/Fur_Feathers_and_Fins_Pet_Boutique_-_logo_and_color_codes_page-0001_mayg0o.jpg" alt="Fur, Feathers, and Fins Pet Boutique Logo" class="h-10 mb-4">
+                    <p class="text-sm text-gray-400 max-w-xs">Curated, high-quality pet supplies, delivered with care.</p>
+                </div>
+                
+                <div>
+                    <h4 class="font-semibold tracking-wider uppercase text-white mb-4">Shop By Pet</h4>
+                    <ul class="space-y-3">
+                        <li><a href="products.html" class="text-sm hover:text-secondary transition duration-300">Dogs</a></li>
+                        <li><a href="products.html" class="text-sm hover:text-secondary transition duration-300">Cats</a></li>
+                        <li><a href="products.html" class="text-sm hover:text-secondary transition duration-300">Birds</a></li>
+                        <li><a href="products.html" class="text-sm hover:text-secondary transition duration-300">Fish</a></li>
+                        <li><a href="products.html" class="text-sm hover:text-secondary transition duration-300">Small Pets</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="font-semibold tracking-wider uppercase text-white mb-4">Quick Links</h4>
+                    <ul class="space-y-3">
+                        <li><a href="about.html" class="text-sm hover:text-secondary transition duration-300">About Us</a></li>
+                        <li><a href="contact.html" class="text-sm hover:text-secondary transition duration-300">Contact Us</a></li>
+                        <li><a href="products.html" class="text-sm hover:text-secondary transition duration-300">Products</a></li>
+                        <li><a href="#" class="text-sm hover:text-secondary transition duration-300">Shipping Policy</a></li>
+                        <li><a href="#" class="text-sm hover:text-secondary transition duration-300">Terms of Service</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="font-semibold tracking-wider uppercase text-white mb-4">Contact Us</h4>
+                    <ul class="space-y-3 text-sm">
+                        <li>Email: support@furfeathersfins.com</li>
+                        <li>Phone: (800) 555-PETS</li>
+                        <li>123 Pet Way, Suite 100</li>
+                        <li>Anytown, USA 12345</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="mt-12 pt-8 border-t border-gray-700 text-center text-gray-500 text-sm">
+                <p>&copy; 2025 Fur, Feathers, and Fins. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

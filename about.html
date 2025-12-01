@@ -1,0 +1,158 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fur, Feathers, and Fins - About Us</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Poppins', 'sans-serif'],
+                    },
+                    colors: {
+                        primary: {
+                            DEFAULT: '#252F48',
+                            'dark': '#1B2232' 
+                        },
+                        secondary: {
+                            DEFAULT: '#20BCB6',
+                        },
+                        accent: {
+                            DEFAULT: '#D16D79',
+                        },
+                        'gray-light': '#EDEDEE',
+                        'gray-medium': '#D1D5DB',
+                        'gray-dark': '#6c757d',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+<body class="font-sans antialiased text-primary bg-white">
+
+    <header class="bg-white border-b border-gray-medium sticky top-0 z-50 shadow-sm">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <a href="index.html" class="flex-shrink-0 flex items-center">
+                    <img src="https://res.cloudinary.com/dtwmyyf3b/image/upload/v1762439716/Fur_Feathers_and_Fins_Pet_Boutique_-_logo_and_color_codes_page-0001_mayg0o.jpg" alt="Fur, Feathers, and Fins Pet Boutique Logo" class="h-12 w-auto">
+                </a>
+
+                <nav class="hidden lg:flex lg:space-x-4">
+                    <a href="index.html" class="nav-link border-b-2 border-transparent hover:border-secondary hover:text-secondary inline-flex items-center px-1 pt-1 text-base font-semibold">Home</a>
+                    <a href="products.html" class="nav-link border-b-2 border-transparent hover:border-secondary hover:text-secondary inline-flex items-center px-1 pt-1 text-base font-semibold">Products</a>
+                    <a href="about.html" class="nav-link border-b-2 border-transparent hover:border-secondary hover:text-secondary inline-flex items-center px-1 pt-1 text-base font-semibold">About Us</a>
+                    <a href="contact.html" class="nav-link border-b-2 border-transparent hover:border-secondary hover:text-secondary inline-flex items-center px-1 pt-1 text-base font-semibold">Contact Us</a>
+                </nav>
+
+                <div class="flex items-center">
+                    <button class="p-2 text-gray-dark hover:text-primary rounded-full hover:bg-gray-light">
+                        <span class="sr-only">Search</span>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+                    </button>
+                    <a href="cart.html" class="cart-icon-wrapper ml-2 p-2 text-gray-dark hover:text-primary rounded-full hover:bg-gray-light">
+                        <span class="sr-only">Cart</span>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path><line x1="3" y1="6" x2="21" y2="6"></line><path d="M16 10a4 4 0 0 1-8 0"></path></svg>
+                        <span id="cart-indicator-dot" class=""></span>
+                    </a>
+                    <button id="mobile-menu-btn" class="lg:hidden ml-2 p-2 text-gray-dark hover:text-primary">
+                        <span class="sr-only">Open menu</span>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div id="mobile-menu" class="lg:hidden hidden border-t border-gray-medium">
+            <div class="space-y-1 pt-2 pb-3 px-2">
+                <a href="index.html" class="nav-link mobile block px-3 py-2 rounded-md text-base font-semibold text-primary hover:bg-gray-light">Home</a>
+                <a href="products.html" class="nav-link mobile block px-3 py-2 rounded-md text-base font-semibold text-primary hover:bg-gray-light">Products</a>
+                <a href="about.html" class="nav-link mobile block px-3 py-2 rounded-md text-base font-semibold text-primary hover:bg-gray-light">About Us</a>
+                <a href="contact.html" class="nav-link mobile block px-3 py-2 rounded-md text-base font-semibold text-primary hover:bg-gray-light">Contact Us</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8 py-12">
+            <div class="max-w-4xl mx-auto bg-white p-10 rounded-lg shadow-lg border border-gray-medium">
+                <h1 class="text-4xl font-bold text-center mb-8">About Fur, Feathers, and Fins</h1>
+                
+                <img src="https://placehold.co/800x300/252F48/EDEDEE?text=Our+Team+of+Pet+Lovers" alt="Our Team" class="w-full h-64 object-cover rounded-lg mb-8">
+
+                <h2 class="text-2xl font-bold text-primary mb-3">Our Story</h2>
+                <p class="text-gray-dark text-lg mb-6 leading-relaxed">
+                    Founded in 2024, Fur, Feathers, and Fins was born from a simple idea: to make it easier for pet parents to find high-quality, unique, and genuinely healthy products for their beloved companions. We're a small team of passionate pet lovers who believe every animal deserves the best.
+                </p>
+
+                <h2 class="text-2xl font-bold text-primary mb-3">Our Mission</h2>
+                <p class="text-gray-dark text-lg mb-6 leading-relaxed">
+                    Our mission is to provide a curated collection of pet supplies that are "pet-approved" in every sense. Thoughtfully designed, responsibly sourced, and delivered with care. We partner with independent creators and trusted brands to build a boutique shop that's as unique as your pet.
+                </p>
+            </div>
+        </div>
+
+    </main>
+
+    <footer class="bg-primary text-gray-medium mt-20">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8 py-16">
+            <div class="grid grid-cols-1 md:grid-cols-4 lg:grid-cols-5 gap-8">
+                <div class="lg:col-span-2">
+                    <img src="https://res.cloudinary.com/dtwmyyf3b/image/upload/v1762439716/Fur_Feathers_and_Fins_Pet_Boutique_-_logo_and_color_codes_page-0001_mayg0o.jpg" alt="Fur, Feathers, and Fins Pet Boutique Logo" class="h-10 mb-4">
+                    <p class="text-sm text-gray-400 max-w-xs">Curated, high-quality pet supplies, delivered with care.</p>
+                </div>
+                
+                <div>
+                    <h4 class="font-semibold tracking-wider uppercase text-white mb-4">Shop By Pet</h4>
+                    <ul class="space-y-3">
+                        <li><a href="products.html" class="text-sm hover:text-secondary transition duration-300">Dogs</a></li>
+                        <li><a href="products.html" class="text-sm hover:text-secondary transition duration-300">Cats</a></li>
+                        <li><a href="products.html" class="text-sm hover:text-secondary transition duration-300">Birds</a></li>
+                        <li><a href="products.html" class="text-sm hover:text-secondary transition duration-300">Fish</a></li>
+                        <li><a href="products.html" class="text-sm hover:text-secondary transition duration-300">Small Pets</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="font-semibold tracking-wider uppercase text-white mb-4">Quick Links</h4>
+                    <ul class="space-y-3">
+                        <li><a href="about.html" class="text-sm hover:text-secondary transition duration-300">About Us</a></li>
+                        <li><a href="contact.html" class="text-sm hover:text-secondary transition duration-300">Contact Us</a></li>
+                        <li><a href="products.html" class="text-sm hover:text-secondary transition duration-300">Products</a></li>
+                        <li><a href="#" class="text-sm hover:text-secondary transition duration-300">Shipping Policy</a></li>
+                        <li><a href="#" class="text-sm hover:text-secondary transition duration-300">Terms of Service</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="font-semibold tracking-wider uppercase text-white mb-4">Contact Us</h4>
+                    <ul class="space-y-3 text-sm">
+                        <li>Email: support@furfeathersfins.com</li>
+                        <li>Phone: (800) 555-PETS</li>
+                        <li>123 Pet Way, Suite 100</li>
+                        <li>Anytown, USA 12345</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="mt-12 pt-8 border-t border-gray-700 text-center text-gray-500 text-sm">
+                <p>&copy; 2025 Fur, Feathers, and Fins. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,289 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fur, Feathers, and Fins Pet Boutique</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Poppins', 'sans-serif'],
+                    },
+                    colors: {
+                        primary: {
+                            DEFAULT: '#252F48', // New Primary Dark
+                            'dark': '#1B2232' // Darker shade
+                        },
+                        secondary: {
+                            DEFAULT: '#20BCB6', // New Action Teal
+                        },
+                        accent: {
+                            DEFAULT: '#D16D79', // New Warm Rose
+                        },
+                        'gray-light': '#EDEDEE', // New Light BG
+                        'gray-medium': '#D1D5DB', // Neutral gray
+                        'gray-dark': '#6c757d', // Kept for body text
+                    }
+                }
+            }
+        }
+    </script>
+
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+<body class="font-sans antialiased text-primary bg-white">
+
+    <header class="bg-white border-b border-gray-medium sticky top-0 z-50 shadow-sm">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <a href="index.html" class="flex-shrink-0 flex items-center">
+                    <img src="https://res.cloudinary.com/dtwmyyf3b/image/upload/v1762439716/Fur_Feathers_and_Fins_Pet_Boutique_-_logo_and_color_codes_page-0001_mayg0o.jpg" alt="Fur, Feathers, and Fins Pet Boutique Logo" class="h-12 w-auto">
+                </a>
+
+                <nav class="hidden lg:flex lg:space-x-4">
+                    <a href="index.html" class="nav-link border-b-2 border-transparent hover:border-secondary hover:text-secondary inline-flex items-center px-1 pt-1 text-base font-semibold">Home</a>
+                    <a href="products.html" class="nav-link border-b-2 border-transparent hover:border-secondary hover:text-secondary inline-flex items-center px-1 pt-1 text-base font-semibold">Products</a>
+                    <a href="about.html" class="nav-link border-b-2 border-transparent hover:border-secondary hover:text-secondary inline-flex items-center px-1 pt-1 text-base font-semibold">About Us</a>
+                    <a href="contact.html" class="nav-link border-b-2 border-transparent hover:border-secondary hover:text-secondary inline-flex items-center px-1 pt-1 text-base font-semibold">Contact Us</a>
+                </nav>
+
+                <div class="flex items-center">
+                    <button class="p-2 text-gray-dark hover:text-primary rounded-full hover:bg-gray-light">
+                        <span class="sr-only">Search</span>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+                    </button>
+
+                    <a href="cart.html" class="cart-icon-wrapper ml-2 p-2 text-gray-dark hover:text-primary rounded-full hover:bg-gray-light">
+                        <span class="sr-only">Cart</span>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path><line x1="3" y1="6" x2="21" y2="6"></line><path d="M16 10a4 4 0 0 1-8 0"></path></svg>
+                        <span id="cart-indicator-dot" class=""></span>
+                    </a>
+                    
+                    <button id="mobile-menu-btn" class="lg:hidden ml-2 p-2 text-gray-dark hover:text-primary">
+                        <span class="sr-only">Open menu</span>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div id="mobile-menu" class="lg:hidden hidden border-t border-gray-medium">
+            <div class="space-y-1 pt-2 pb-3 px-2">
+                <a href="index.html" class="nav-link mobile block px-3 py-2 rounded-md text-base font-semibold text-primary hover:bg-gray-light">Home</a>
+                <a href="products.html" class="nav-link mobile block px-3 py-2 rounded-md text-base font-semibold text-primary hover:bg-gray-light">Products</a>
+                <a href="about.html" class="nav-link mobile block px-3 py-2 rounded-md text-base font-semibold text-primary hover:bg-gray-light">About Us</a>
+                <a href="contact.html" class="nav-link mobile block px-3 py-2 rounded-md text-base font-semibold text-primary hover:bg-gray-light">Contact Us</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+
+       <section class="relative w-full h-[350px] md:h-[500px] lg:h-[600px] bg-primary-dark overflow-hidden">
+            <!-- Background Image -->
+            <div class="absolute inset-0 w-full h-full bg-cover bg-center" style="background-image: url('https://res.cloudinary.com/dtwmyyf3b/image/upload/v1763028695/Hero_Image_-_AdobeStock_833703606_k3mwlj.jpg');">
+                <div class="absolute inset-0 bg-black/40"></div>
+            </div>
+            <!-- Content -->
+            <!-- UPDATED: Changed items-start and text-left to items-center and text-center -->
+            <div class="container mx-auto px-4 sm:px-6 lg:px-8 h-full flex flex-col justify-center items-center text-center text-white relative z-10">
+                <h1 class="text-4xl md:text-6xl font-bold leading-tight max-w-lg">Your Pet's Boutique.</h1>
+                <p class="mt-4 text-lg text-gray-200 max-w-lg">Quality supplies for every fur, feather, and fin in your family.</p>
+                <a href="#" class="inline-block bg-secondary text-white font-bold py-3 px-8 rounded-lg mt-8 text-lg transition duration-300 hover:bg-white hover:text-secondary">
+                    Shop All Pet Supplies
+                </a>
+            </div>
+        </section>
+
+        <section class="container mx-auto px-4 sm:px-6 lg:px-8 py-16 grid md:grid-cols-3 gap-8">
+            <div class="text-center">
+                <svg class="h-12 w-12 mx-auto mb-4 text-secondary" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M8.25 18.75a1.5 1.5 0 01-3 0m3 0a1.5 1.5 0 00-3 0m3 0h6m-9 0H3.375a1.125 1.125 0 01-1.125-1.125V14.25m17.25 4.5a1.5 1.5 0 01-3 0m3 0a1.5 1.5 0 00-3 0m3 0h1.125c.621 0 1.125-.504 1.125-1.125V14.25m-17.25 4.5h1.125c.621 0 1.125-.504 1.125-1.125V14.25m0 0V4.875c0-.621.504-1.125 1.125-1.125h13.5c.621 0 1.125.504 1.125 1.125v9.375m-17.25 0h17.25" />
+                </svg>
+                <h3 class="text-xl font-bold mb-2">Fast, Free Shipping</h3>
+                <p class="text-gray-dark">Get your pet's favorites delivered fast. Free shipping on orders over $50.</p>
+            </div>
+            <div class="text-center">
+                <svg class="h-12 w-12 mx-auto mb-4 text-secondary" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                </svg>
+                <h3 class="text-xl font-bold mb-2">Curated Selection</h3>
+                <p class="text-gray-dark">Only the best foods, toys, and supplies, hand-picked by pet lovers.</p>
+            </div>
+            <div class="text-center">
+                <svg class="h-12 w-12 mx-auto mb-4 text-secondary" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M21 11.25v8.25a1.5 1.5 0 01-1.5 1.5H5.25a1.5 1.5 0 01-1.5-1.5v-8.25M12 4.875A2.625 2.625 0 1012 9.375a2.625 2.625 0 000-4.5z" />
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M18.75 6H18a.75.75 0 00-.75.75v.75c0 .414.336.75.75.75h.75A.75.75 0 0019.5 7.5V6.75A.75.75 0 0018.75 6z" />
+                </svg>
+                <h3 class="text-xl font-bold mb-2">Expert Pet-vice</h3>
+                <p class="text-gray-dark">Our team is here to help you find the perfect products for your companion.</p>
+            </div>
+        </section>
+
+        <section id="page-home-niche-shops" class="py-16 bg-gray-light">
+            <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-3xl font-bold text-center mb-10">Shop by Pet</h2>
+                <div class="grid grid-cols-1 sm:grid-cols-3 lg:grid-cols-5 gap-6">
+                    <a href="products.html" class="group text-center p-6 bg-white rounded-lg shadow-sm border border-gray-medium transition-all duration-300 hover:shadow-xl hover:border-secondary">
+                        <img src="https://res.cloudinary.com/dtwmyyf3b/image/upload/v1763032293/dog_wvb425.jpg" alt="Dog Supplies" class="category-card-img mx-auto mb-4 transition-transform duration-300 group-hover:scale-105">
+                        <h3 class="text-lg font-semibold text-primary">Dogs</h3>
+                        <p class="text-sm text-gray-dark">Food, toys, beds & more.</p>
+                    </a>
+                    <a href="products.html" class="group text-center p-6 bg-white rounded-lg shadow-sm border border-gray-medium transition-all duration-300 hover:shadow-xl hover:border-secondary">
+                        <img src="https://res.cloudinary.com/dtwmyyf3b/image/upload/v1763032294/cat_fxhs4h.jpg" alt="Cat Supplies" class="category-card-img mx-auto mb-4 transition-transform duration-300 group-hover:scale-105">
+                        <h3 class="text-lg font-semibold text-primary">Cats</h3>
+                        <p class="text-sm text-gray-dark">Trees, litter, treats & more.</p>
+                    </a>
+                    <a href="products.html" class="group text-center p-6 bg-white rounded-lg shadow-sm border border-gray-medium transition-all duration-300 hover:shadow-xl hover:border-secondary">
+                        <img src="https://res.cloudinary.com/dtwmyyf3b/image/upload/v1763032294/birds_elicau.jpg" alt="Bird Supplies" class="category-card-img mx-auto mb-4 transition-transform duration-300 group-hover:scale-105">
+                        <h3 class="text-lg font-semibold text-primary">Birds</h3>
+                        <p class="text-sm text-gray-dark">Seed, cages, toys & more.</p>
+                    </a>
+                    <a href="products.html" class="group text-center p-6 bg-white rounded-lg shadow-sm border border-gray-medium transition-all duration-300 hover:shadow-xl hover:border-secondary">
+                        <img src="https://res.cloudinary.com/dtwmyyf3b/image/upload/v1763032293/fish_i1g63n.jpg" alt="Fish Supplies" class="category-card-img mx-auto mb-4 transition-transform duration-300 group-hover:scale-105">
+                        <h3 class="text-lg font-semibold text-primary">Fish</h3>
+                        <p class="text-sm text-gray-dark">Tanks, filters, food & more.</p>
+                    </a>
+                    <a href="products.html" class="group text-center p-6 bg-white rounded-lg shadow-sm border border-gray-medium transition-all duration-300 hover:shadow-xl hover:border-secondary">
+                        <img src="https://res.cloudinary.com/dtwmyyf3b/image/upload/v1763032292/hamster_and_rabbit_wugzlr.jpg" alt="Small Pet Supplies" class="category-card-img mx-auto mb-4 transition-transform duration-300 group-hover:scale-105">
+                        <h3 class="text-lg font-semibold text-primary">Small Pets</h3>
+                        <p class="text-sm text-gray-dark">Cages, bedding, food & more.</p>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-16">
+            <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-3xl font-bold text-center mb-10">Trending Products</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                    
+                    <div class="product-card">
+                        <a href="product-detail.html" class="block bg-white rounded-lg shadow-md overflow-hidden border border-gray-medium group transition-shadow hover:shadow-xl">
+                            <img src="https://placehold.co/600x600/F0F0F0/AAA?text=Dog+Food" alt="Product 1" class="w-full h-64 object-cover">
+                            <div class="p-6">
+                                <h3 class="product-title font-bold text-lg truncate">Premium Grain-Free Dog Food</h3>
+                                <p class="product-price text-xl font-bold text-secondary mt-2 mb-4">$64.99</p>
+                                <button class="add-to-cart-btn w-full bg-primary text-white py-2 px-4 rounded-lg font-medium hover:bg-primary-dark transition duration-300">Add to Cart</button>
+                            </div>
+                        </a>
+                    </div>
+                    <div class="product-card">
+                        <a href="product-detail.html" class="block bg-white rounded-lg shadow-md overflow-hidden border border-gray-medium group transition-shadow hover:shadow-xl">
+                            <img src="https://placehold.co/600x600/F0F0F0/AAA?text=Cat+Tower" alt="Product 2" class="w-full h-64 object-cover">
+                            <div class="p-6">
+                                <h3 class="product-title font-bold text-lg truncate">Cozy Cat Tower</h3>
+                                <p class="product-price text-xl font-bold text-secondary mt-2 mb-4">$89.99</p>
+                                <button class="add-to-cart-btn w-full bg-primary text-white py-2 px-4 rounded-lg font-medium hover:bg-primary-dark transition duration-300">Add to Cart</button>
+                            </div>
+                        </a>
+                    </div>
+                    <div class="product-card">
+                        <a href="product-detail.html" class="block bg-white rounded-lg shadow-md overflow-hidden border border-gray-medium group transition-shadow hover:shadow-xl">
+                            <img src="https://placehold.co/600x600/F0F0F0/AAA?text=Bird+Seed" alt="Product 3" class="w-full h-64 object-cover">
+                            <div class="p-6">
+                                <h3 class="product-title font-bold text-lg truncate">Natural Bird Seed Mix</h3>
+                                <p class="product-price text-xl font-bold text-secondary mt-2 mb-4">$22.50</p>
+                                <button class="add-to-cart-btn w-full bg-primary text-white py-2 px-4 rounded-lg font-medium hover:bg-primary-dark transition duration-300">Add to Cart</button>
+                            </div>
+                        </a>
+                    </div>
+                    <div class="product-card">
+                        <a href="product-detail.html" class="block bg-white rounded-lg shadow-md overflow-hidden border border-gray-medium group transition-shadow hover:shadow-xl">
+                            <img src="https://placehold.co/600x600/F0F0F0/AAA?text=Aquarium+Filter" alt="Product 4" class="w-full h-64 object-cover">
+                            <div class="p-6">
+                                <h3 class="product-title font-bold text-lg truncate">Aquarium Filter System</h3>
+                                <p class="product-price text-xl font-bold text-secondary mt-2 mb-4">$49.95</p>
+                                <button class="add-to-cart-btn w-full bg-primary text-white py-2 px-4 rounded-lg font-medium hover:bg-primary-dark transition duration-300">Add to Cart</button>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-20 bg-gray-light">
+            <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid lg:grid-cols-2 gap-12 items-center">
+                    <div class="text-center">
+                        <img src="https://placehold.co/600x600/D16D79/FFFFFF?text=Product+of+the+Week" alt="Product of the Week" class="rounded-lg shadow-2xl w-full max-w-md mx-auto border-4 border-white">
+                    </div>
+                    <div class="text-primary-dark">
+                        <span class="text-accent font-bold tracking-widest uppercase">Deal of the Week</span>
+                        <h2 class="text-4xl md:text-5xl font-bold mt-4 mb-6 text-primary">Orthopedic Dog Bed</h2>
+                        <p class="text-lg text-gray-dark leading-relaxed mb-8">
+                            Give your best friend the comfort they deserve. This vet-recommended memory foam bed provides ultimate support for joints and ensures a restful sleep. Machine washable cover.
+                        </p>
+                        <div class="flex items-baseline gap-4 mb-8">
+                            <span class="text-5xl font-bold text-secondary">$79.99</span>
+                            <span class="text-2xl text-gray-dark line-through">$119.99</span>
+                        </div>
+                        <a href="product-detail.html" class="inline-block bg-primary text-white font-bold py-4 px-10 rounded-lg text-lg transition duration-300 hover:bg-primary-dark">
+                            Shop The Deal
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="bg-primary text-gray-medium mt-20">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8 py-16">
+            <div class="grid grid-cols-1 md:grid-cols-4 lg:grid-cols-5 gap-8">
+                <div class="lg:col-span-2">
+                    <img src="https://res.cloudinary.com/dtwmyyf3b/image/upload/v1762439716/Fur_Feathers_and_Fins_Pet_Boutique_-_logo_and_color_codes_page-0001_mayg0o.jpg" alt="Fur, Feathers, and Fins Pet Boutique Logo" class="h-10 mb-4">
+                    <p class="text-sm text-gray-400 max-w-xs">Curated, high-quality pet supplies, delivered with care.</p>
+                </div>
+                
+                <div>
+                    <h4 class="font-semibold tracking-wider uppercase text-white mb-4">Shop By Pet</h4>
+                    <ul class="space-y-3">
+                        <li><a href="products.html" class="text-sm hover:text-secondary transition duration-300">Dogs</a></li>
+                        <li><a href="products.html" class="text-sm hover:text-secondary transition duration-300">Cats</a></li>
+                        <li><a href="products.html" class="text-sm hover:text-secondary transition duration-300">Birds</a></li>
+                        <li><a href="products.html" class="text-sm hover:text-secondary transition duration-300">Fish</a></li>
+                        <li><a href="products.html" class="text-sm hover:text-secondary transition duration-300">Small Pets</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="font-semibold tracking-wider uppercase text-white mb-4">Quick Links</h4>
+                    <ul class="space-y-3">
+                        <li><a href="about.html" class="text-sm hover:text-secondary transition duration-300">About Us</a></li>
+                        <li><a href="contact.html" class="text-sm hover:text-secondary transition duration-300">Contact Us</a></li>
+                        <li><a href="products.html" class="text-sm hover:text-secondary transition duration-300">Products</a></li>
+                        <li><a href="#" class="text-sm hover:text-secondary transition duration-300">Shipping Policy</a></li>
+                        <li><a href="#" class="text-sm hover:text-secondary transition duration-300">Terms of Service</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="font-semibold tracking-wider uppercase text-white mb-4">Contact Us</h4>
+                    <ul class="space-y-3 text-sm">
+                        <li>Email: support@furfeathersfins.com</li>
+                        <li>Phone: (800) 555-PETS</li>
+                        <li>123 Pet Way, Suite 100</li>
+                        <li>Anytown, USA 12345</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="mt-12 pt-8 border-t border-gray-700 text-center text-gray-500 text-sm">
+                <p>&copy; 2025 Fur, Feathers, and Fins. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
